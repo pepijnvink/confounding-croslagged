@@ -48,290 +48,290 @@
 "True Model",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0
 "True Model",5,"Scenario~6","Chaotic~Effects","Scenario 6",0
 "CLPM",2,"Scenario~0","No~Confounding","Scenario 0",6.55617782285844e-11
-"CLPM",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0589063321349362
-"CLPM",2,"Scenario~2","Step","Scenario 2",0.0589066841653986
-"CLPM",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0530156989678388
-"CLPM",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0578754712321788
-"CLPM",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0589063339009541
-"CLPM",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0589063591992829
+"CLPM",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0589063321349666
+"CLPM",2,"Scenario~2","Step","Scenario 2",0.0589066841653992
+"CLPM",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0530156989675888
+"CLPM",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0578754712318418
+"CLPM",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0589063339009551
+"CLPM",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0589063591992828
 "CLPM",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0603820130376385
-"CLPM",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0563357846650788
-"CLPM",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0591645506710336
-"CLPM",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0584564869894867
-"CLPM",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0833311858071572
+"CLPM",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0563357846624312
+"CLPM",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0591645506710337
+"CLPM",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0584564869894863
+"CLPM",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0833311851803449
 "CLPM",3,"Scenario~0","No~Confounding","Scenario 0",6.65130034382955e-11
-"CLPM",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0589063322168272
-"CLPM",3,"Scenario~2","Step","Scenario 2",0.0471250657458419
-"CLPM",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.021579918868112
-"CLPM",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0598655713645287
-"CLPM",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.061857693881251
-"CLPM",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0640474457413354
-"CLPM",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0492220909237705
-"CLPM",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0547540822415881
-"CLPM",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0589985112913643
-"CLPM",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0603318766248783
-"CLPM",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.0702604318507149
+"CLPM",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0589063322168302
+"CLPM",3,"Scenario~2","Step","Scenario 2",0.0471250657458417
+"CLPM",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.021579918868055
+"CLPM",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0598655712827683
+"CLPM",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0618576938812504
+"CLPM",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0640474457413358
+"CLPM",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0492220909237708
+"CLPM",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0547540822475171
+"CLPM",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0589985112913647
+"CLPM",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.060331876624878
+"CLPM",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.070260433361316
 "CLPM",4,"Scenario~0","No~Confounding","Scenario 0",1.30915417395627e-11
-"CLPM",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0589063321806985
-"CLPM",4,"Scenario~2","Step","Scenario 2",0.0144341184980064
-"CLPM",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.00948815462576089
-"CLPM",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0564183633945307
-"CLPM",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0305709029669477
-"CLPM",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.063688482336057
+"CLPM",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0589063321806816
+"CLPM",4,"Scenario~2","Step","Scenario 2",0.0144341184980065
+"CLPM",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.00948815461603716
+"CLPM",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0564183633945186
+"CLPM",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0305709029669478
+"CLPM",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0636884823360571
 "CLPM",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0380367289592095
-"CLPM",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0566525629068266
-"CLPM",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0593059338986053
-"CLPM",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0569373655176217
-"CLPM",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0564215968494609
+"CLPM",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0566525630240345
+"CLPM",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.059305933898605
+"CLPM",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.056937365517622
+"CLPM",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0564215897778637
 "CLPM",5,"Scenario~0","No~Confounding","Scenario 0",7.95839921741148e-11
-"CLPM",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0589063323263447
+"CLPM",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0589063323263231
 "CLPM",5,"Scenario~2","Step","Scenario 2",0.0297612067359689
-"CLPM",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0338801945611196
-"CLPM",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0606965218856611
-"CLPM",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.02298954119246
-"CLPM",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0644392567424167
-"CLPM",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.029853620348633
-"CLPM",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0623287453514048
-"CLPM",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0582595310122256
-"CLPM",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0620391457816711
-"CLPM",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.0575335352738817
+"CLPM",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0338801944908358
+"CLPM",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0606965131182875
+"CLPM",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0229895411924589
+"CLPM",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0644392567424164
+"CLPM",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0298536203486328
+"CLPM",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0623287268328152
+"CLPM",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0582595310122258
+"CLPM",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0620391457816715
+"CLPM",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.0575335352738646
 "CLPM lag 2",2,"Scenario~0","No~Confounding","Scenario 0",6.38874925185107e-11
-"CLPM lag 2",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0589063300612896
-"CLPM lag 2",2,"Scenario~2","Step","Scenario 2",0.0589063313636359
-"CLPM lag 2",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0530156989639251
-"CLPM lag 2",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0578754713677951
-"CLPM lag 2",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0589063712878414
-"CLPM lag 2",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0589063321410242
+"CLPM lag 2",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.05890633006132
+"CLPM lag 2",2,"Scenario~2","Step","Scenario 2",0.0589063313636365
+"CLPM lag 2",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0530156989636752
+"CLPM lag 2",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0578754713674581
+"CLPM lag 2",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0589063712878424
+"CLPM lag 2",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0589063321410241
 "CLPM lag 2",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0603820130309785
-"CLPM lag 2",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0563357882179483
-"CLPM lag 2",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0591645763227734
-"CLPM lag 2",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0584564869932644
-"CLPM lag 2",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0833310124845024
+"CLPM lag 2",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0563357882153007
+"CLPM lag 2",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0591645763227735
+"CLPM lag 2",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.058456486993264
+"CLPM lag 2",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0833310118576902
 "CLPM lag 2",3,"Scenario~0","No~Confounding","Scenario 0",1.92284128897047e-09
-"CLPM lag 2",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0148745020750344
-"CLPM lag 2",3,"Scenario~2","Step","Scenario 2",0.0118995978202101
-"CLPM lag 2",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.000976726655499804
-"CLPM lag 2",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0170621751384331
-"CLPM lag 2",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0183820277013177
-"CLPM lag 2",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0178457818201549
-"CLPM lag 2",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0141084702196412
-"CLPM lag 2",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0122145423352451
-"CLPM lag 2",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0163411185260328
-"CLPM lag 2",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0160065121925724
-"CLPM lag 2",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.0304427795187911
+"CLPM lag 2",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0148745020750374
+"CLPM lag 2",3,"Scenario~2","Step","Scenario 2",0.0118995978202099
+"CLPM lag 2",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.000976726655442753
+"CLPM lag 2",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0170621750566727
+"CLPM lag 2",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0183820277013171
+"CLPM lag 2",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0178457818201554
+"CLPM lag 2",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0141084702196415
+"CLPM lag 2",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0122145423411742
+"CLPM lag 2",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0163411185260332
+"CLPM lag 2",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.016006512192572
+"CLPM lag 2",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.0304427810293922
 "CLPM lag 2",4,"Scenario~0","No~Confounding","Scenario 0",1.30649978336006e-09
-"CLPM lag 2",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0148744957900878
-"CLPM lag 2",4,"Scenario~2","Step","Scenario 2",0.0115007373035823
-"CLPM lag 2",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0135645928221459
-"CLPM lag 2",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0103712877085502
-"CLPM lag 2",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00854092303012581
-"CLPM lag 2",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.021089897415431
+"CLPM lag 2",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0148744957900709
+"CLPM lag 2",4,"Scenario~2","Step","Scenario 2",0.0115007373035824
+"CLPM lag 2",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0135645928124221
+"CLPM lag 2",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0103712877085381
+"CLPM lag 2",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00854092303012598
+"CLPM lag 2",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0210898974154311
 "CLPM lag 2",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0106732767423447
-"CLPM lag 2",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0142751166451499
-"CLPM lag 2",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0123926891976854
-"CLPM lag 2",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0127909190836528
-"CLPM lag 2",4,"Scenario~6","Chaotic~Effects","Scenario 6",1.98020098973739e-06
+"CLPM lag 2",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0142751167623578
+"CLPM lag 2",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0123926891976851
+"CLPM lag 2",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0127909190836531
+"CLPM lag 2",4,"Scenario~6","Chaotic~Effects","Scenario 6",1.97312939262395e-06
 "CLPM lag 2",5,"Scenario~0","No~Confounding","Scenario 0",4.74106448544731e-10
-"CLPM lag 2",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.0148744985162045
-"CLPM lag 2",5,"Scenario~2","Step","Scenario 2",0.0334047215427755
-"CLPM lag 2",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0299649578450376
-"CLPM lag 2",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0190459843414245
-"CLPM lag 2",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00177840212873018
-"CLPM lag 2",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0187310895998252
-"CLPM lag 2",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00716348164190182
-"CLPM lag 2",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0178681123162366
-"CLPM lag 2",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0182152958235279
-"CLPM lag 2",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0173079154213309
-"CLPM lag 2",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.00347045014132316
+"CLPM lag 2",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",0.014874498516183
+"CLPM lag 2",5,"Scenario~2","Step","Scenario 2",0.0334047215427754
+"CLPM lag 2",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0299649577747539
+"CLPM lag 2",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0190459755740509
+"CLPM lag 2",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00177840212873127
+"CLPM lag 2",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0187310895998248
+"CLPM lag 2",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00716348164190164
+"CLPM lag 2",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0178680937976471
+"CLPM lag 2",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.0182152958235281
+"CLPM lag 2",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.0173079154213312
+"CLPM lag 2",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.00347045014130611
 "DPM",2,"Scenario~0","No~Confounding","Scenario 0",3.30905701451112e-09
-"DPM",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",5.31473200171551e-09
-"DPM",2,"Scenario~2","Step","Scenario 2",0.0148478487429306
-"DPM",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0173038480415306
-"DPM",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00223823881952344
-"DPM",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00320236720012809
-"DPM",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00175185264335008
-"DPM",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00425820146992796
-"DPM",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00599439756481285
-"DPM",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000911639739523115
-"DPM",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000795045146378029
-"DPM",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0121662109264994
-"DPM",3,"Scenario~0","No~Confounding","Scenario 0",8.96987019383122e-09
-"DPM",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",5.29256019565771e-09
-"DPM",3,"Scenario~2","Step","Scenario 2",0.00458247697856409
-"DPM",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0131054152214214
-"DPM",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.000315498860041438
-"DPM",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00801011749084329
-"DPM",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00424516655620702
-"DPM",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0070975478845353
-"DPM",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00251085502684431
-"DPM",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000360654066937569
-"DPM",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",8.03472929314514e-05
-"DPM",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.00536406695951895
-"DPM",4,"Scenario~0","No~Confounding","Scenario 0",1.1384614292953e-08
-"DPM",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",5.22731137542198e-09
-"DPM",4,"Scenario~2","Step","Scenario 2",0.0026929756316544
-"DPM",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.00837965658963524
-"DPM",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00426711156380066
-"DPM",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00897023761496515
-"DPM",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00712093900547764
-"DPM",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0107675174269545
-"DPM",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00293220395351532
-"DPM",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00113771802203676
-"DPM",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00173964260649109
-"DPM",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0195291851762672
+"DPM",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",7.97329327562046e-10
+"DPM",2,"Scenario~2","Step","Scenario 2",0.0148478487429372
+"DPM",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0173038480412842
+"DPM",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0022382388202285
+"DPM",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00320236720013176
+"DPM",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00175185264335187
+"DPM",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00425820146996458
+"DPM",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00599439756216445
+"DPM",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000911639739544196
+"DPM",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000795046110983882
+"DPM",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0121662102886245
+"DPM",3,"Scenario~0","No~Confounding","Scenario 0",8.9698703326091e-09
+"DPM",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.18913212610039e-10
+"DPM",3,"Scenario~2","Step","Scenario 2",0.00458247697851381
+"DPM",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0131054152213673
+"DPM",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00031549894146396
+"DPM",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00801011749084488
+"DPM",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00424516655613179
+"DPM",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00709754788457317
+"DPM",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00251085503274495
+"DPM",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000360654066932919
+"DPM",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",8.0346416977406e-05
+"DPM",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.00536406546560599
+"DPM",4,"Scenario~0","No~Confounding","Scenario 0",1.13846144039753e-08
+"DPM",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",2.71852669542216e-09
+"DPM",4,"Scenario~2","Step","Scenario 2",0.00269297563161928
+"DPM",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.00837965659936284
+"DPM",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00426711156297389
+"DPM",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00897023761496632
+"DPM",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00712093900537995
+"DPM",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0107675174269993
+"DPM",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00293220407069489
+"DPM",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00113771802204457
+"DPM",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00173964226272544
+"DPM",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0195291922623316
 "DPM",5,"Scenario~0","No~Confounding","Scenario 0",1.13624538111701e-08
-"DPM",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.43659042994848e-09
-"DPM",5,"Scenario~2","Step","Scenario 2",0.00199086412119742
-"DPM",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0104938818277734
-"DPM",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00190636720646752
-"DPM",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00901879623605
-"DPM",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00824720839284936
-"DPM",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0179335016888208
-"DPM",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00861917553483342
-"DPM",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000390669338997479
-"DPM",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000859437181902428
-"DPM",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.0169012695540782
-"DPM-free",2,"Scenario~0","No~Confounding","Scenario 0",0.00187965693768993
-"DPM-free",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",6.48914180723104e-09
-"DPM-free",2,"Scenario~2","Step","Scenario 2",2.86587172049213e-09
-"DPM-free",2,"Scenario~3*italic('A')","Linear","Scenario 3A",3.5784268048733e-09
-"DPM-free",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",9.05873431822357e-11
-"DPM-free",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00257636832704421
-"DPM-free",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00756368961066672
-"DPM-free",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.000803099303811589
-"DPM-free",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00626839072292353
-"DPM-free",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00197999042426378
-"DPM-free",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000248037626716005
-"DPM-free",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.00101143565564642
-"DPM-free",3,"Scenario~0","No~Confounding","Scenario 0",0.0131908677602171
-"DPM-free",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.66045610594523e-09
-"DPM-free",3,"Scenario~2","Step","Scenario 2",1.77937029000041e-09
-"DPM-free",3,"Scenario~3*italic('A')","Linear","Scenario 3A",2.30805827228231e-09
-"DPM-free",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",8.35556068778942e-11
-"DPM-free",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00715760815902075
-"DPM-free",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00360024269785116
-"DPM-free",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",8.36217792135607e-07
-"DPM-free",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00789166698083427
-"DPM-free",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000390283871540512
-"DPM-free",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000557298932161665
-"DPM-free",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.0324821661931641
-"DPM-free",4,"Scenario~0","No~Confounding","Scenario 0",1.39498740059363e-08
-"DPM-free",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",3.07690610490408e-09
-"DPM-free",4,"Scenario~2","Step","Scenario 2",1.47630227487205e-09
-"DPM-free",4,"Scenario~3*italic('A')","Linear","Scenario 3A",1.28527832821135e-09
-"DPM-free",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",8.84176801219105e-10
-"DPM-free",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00875641565113347
-"DPM-free",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00363308783458986
-"DPM-free",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00668748529794888
-"DPM-free",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0102028793390121
-"DPM-free",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00254180857209471
-"DPM-free",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00187580790225286
-"DPM-free",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0157937684757897
-"DPM-free",5,"Scenario~0","No~Confounding","Scenario 0",6.39348739228662e-09
-"DPM-free",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",2.44933921755841e-09
-"DPM-free",5,"Scenario~2","Step","Scenario 2",1.33271313429439e-09
-"DPM-free",5,"Scenario~3*italic('A')","Linear","Scenario 3A",2.44985652597673e-09
-"DPM-free",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",7.14620468356131e-09
-"DPM-free",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00900427102708296
-"DPM-free",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00340778808820415
-"DPM-free",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0173415379779308
-"DPM-free",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0141158926714905
-"DPM-free",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00169355991449457
-"DPM-free",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000197886180443044
-"DPM-free",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.00556722947947556
-"RICLPM",2,"Scenario~0","No~Confounding","Scenario 0",7.05722648375318e-09
-"RICLPM",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",7.54287646231866e-10
+"DPM",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.06066867788801e-09
+"DPM",5,"Scenario~2","Step","Scenario 2",0.00199086412121688
+"DPM",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0104938818980566
+"DPM",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00190635843974341
+"DPM",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00901879623605345
+"DPM",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00824720839281333
+"DPM",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.017933501688871
+"DPM",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00861915701622082
+"DPM",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000390669338986446
+"DPM",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000859436612412709
+"DPM",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.0169012695730434
+"DPM-free",2,"Scenario~0","No~Confounding","Scenario 0",0.00187965693769843
+"DPM-free",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",6.4891187423477e-09
+"DPM-free",2,"Scenario~2","Step","Scenario 2",1.88704232795267e-10
+"DPM-free",2,"Scenario~3*italic('A')","Linear","Scenario 3A",8.75869432537257e-10
+"DPM-free",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",1.7886672143419e-09
+"DPM-free",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00257636832704386
+"DPM-free",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00756368870686859
+"DPM-free",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.000803099303810798
+"DPM-free",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00626839072027441
+"DPM-free",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00197999623449543
+"DPM-free",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000248037626716449
+"DPM-free",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.00101143502995031
+"DPM-free",3,"Scenario~0","No~Confounding","Scenario 0",0.0131908677603273
+"DPM-free",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.66046243421647e-09
+"DPM-free",3,"Scenario~2","Step","Scenario 2",2.40097594583766e-10
+"DPM-free",3,"Scenario~3*italic('A')","Linear","Scenario 3A",1.61519378427677e-09
+"DPM-free",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",3.11918468831607e-09
+"DPM-free",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00715760815901931
+"DPM-free",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00360024132707169
+"DPM-free",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",8.36217791413962e-07
+"DPM-free",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00789166697490518
+"DPM-free",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000390286761302358
+"DPM-free",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000557298932161096
+"DPM-free",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.0324821646799668
+"DPM-free",4,"Scenario~0","No~Confounding","Scenario 0",1.39498739365473e-08
+"DPM-free",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",3.07693011347698e-09
+"DPM-free",4,"Scenario~2","Step","Scenario 2",4.68836122702321e-10
+"DPM-free",4,"Scenario~3*italic('A')","Linear","Scenario 3A",2.29576976873425e-09
+"DPM-free",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",5.27614618661687e-10
+"DPM-free",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00875641565113307
+"DPM-free",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00363308354752641
+"DPM-free",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00668748529794884
+"DPM-free",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0102028792218044
+"DPM-free",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00254181023204614
+"DPM-free",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00187580790225288
+"DPM-free",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0157937755542272
+"DPM-free",5,"Scenario~0","No~Confounding","Scenario 0",6.3934875310645e-09
+"DPM-free",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",2.44936315674238e-09
+"DPM-free",5,"Scenario~2","Step","Scenario 2",2.65490254780509e-10
+"DPM-free",5,"Scenario~3*italic('A')","Linear","Scenario 3A",6.77720056463382e-09
+"DPM-free",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",7.54155488058572e-11
+"DPM-free",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00900427102708168
+"DPM-free",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00340778400451942
+"DPM-free",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0173415379779318
+"DPM-free",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0141158741528971
+"DPM-free",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00169355910622088
+"DPM-free",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000197886180442572
+"DPM-free",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.00556722948912003
+"RICLPM",2,"Scenario~0","No~Confounding","Scenario 0",7.05722644211981e-09
+"RICLPM",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",6.08392665413238e-09
 "RICLPM",2,"Scenario~2","Step","Scenario 2",0.0576544800484799
-"RICLPM",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0636564521377508
-"RICLPM",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.000655916905155957
-"RICLPM",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0245681419838109
-"RICLPM",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00301964730572292
-"RICLPM",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0255687952991933
-"RICLPM",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.01419524787696
-"RICLPM",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00215152635611134
-"RICLPM",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000208171055584516
-"RICLPM",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0259761106000117
-"RICLPM",3,"Scenario~0","No~Confounding","Scenario 0",6.38381214557171e-09
-"RICLPM",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.76319182865203e-09
-"RICLPM",3,"Scenario~2","Step","Scenario 2",0.0254701079325591
-"RICLPM",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0609516584716115
-"RICLPM",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.000746141866383873
-"RICLPM",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.014528770709112
-"RICLPM",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0044967592934248
-"RICLPM",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0168482405763551
-"RICLPM",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00761764037807933
-"RICLPM",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000903813473086656
-"RICLPM",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00068174209479277
-"RICLPM",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.0173371663772836
-"RICLPM",4,"Scenario~0","No~Confounding","Scenario 0",3.11479453340979e-11
-"RICLPM",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.57064156125486e-09
-"RICLPM",4,"Scenario~2","Step","Scenario 2",0.00557965467492726
-"RICLPM",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.00091426915511153
-"RICLPM",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.0030144850835981
-"RICLPM",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0143667053977271
-"RICLPM",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00497525070592614
-"RICLPM",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0194412538480828
-"RICLPM",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0165167164048073
-"RICLPM",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000410220941348266
-"RICLPM",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00179662714715977
-"RICLPM",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0104000061398327
-"RICLPM",5,"Scenario~0","No~Confounding","Scenario 0",2.99938274217482e-09
-"RICLPM",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.05555886253939e-09
-"RICLPM",5,"Scenario~2","Step","Scenario 2",0.018615152568183
-"RICLPM",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0312143443588737
-"RICLPM",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",2.96507779717486e-05
-"RICLPM",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0122854488309382
-"RICLPM",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0136678350721874
-"RICLPM",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.02495355583261
-"RICLPM",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00339321960072113
-"RICLPM",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00163650531695687
-"RICLPM",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000626939364507653
-"RICLPM",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.0345971005744044
-"RICLPM-free",2,"Scenario~0","No~Confounding","Scenario 0",0.137195274719187
-"RICLPM-free",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",7.51306294954901e-10
-"RICLPM-free",2,"Scenario~2","Step","Scenario 2",0.0300019552102348
-"RICLPM-free",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0299465649699187
-"RICLPM-free",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00587924000490044
-"RICLPM-free",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00529788980510665
-"RICLPM-free",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00161480654588173
-"RICLPM-free",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.000405816199881934
-"RICLPM-free",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0128438159275643
-"RICLPM-free",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",8.89667062128063e-05
-"RICLPM-free",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000381713949115389
-"RICLPM-free",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0530199532591889
-"RICLPM-free",3,"Scenario~0","No~Confounding","Scenario 0",0.077272207953127
-"RICLPM-free",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",3.821582730823e-09
-"RICLPM-free",3,"Scenario~2","Step","Scenario 2",0.00715201584179036
-"RICLPM-free",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0134586952035512
-"RICLPM-free",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00257496321169869
-"RICLPM-free",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00135617873708746
-"RICLPM-free",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00182417148825292
-"RICLPM-free",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00291520179492556
-"RICLPM-free",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00125794796095532
-"RICLPM-free",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000473139333476799
-"RICLPM-free",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000624485765232663
-"RICLPM-free",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.0221509804683856
-"RICLPM-free",4,"Scenario~0","No~Confounding","Scenario 0",6.93851551214486e-09
-"RICLPM-free",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",6.58090383576226e-09
-"RICLPM-free",4,"Scenario~2","Step","Scenario 2",0.0232838226524407
-"RICLPM-free",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0244977563148502
-"RICLPM-free",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00421199898779237
-"RICLPM-free",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00441557080089407
-"RICLPM-free",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0109950813134795
-"RICLPM-free",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00850135775171081
-"RICLPM-free",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0120901316356009
-"RICLPM-free",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000402471430767451
-"RICLPM-free",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00128521302122965
-"RICLPM-free",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0324575783205595
-"RICLPM-free",5,"Scenario~0","No~Confounding","Scenario 0",7.80189052251856e-10
-"RICLPM-free",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",6.4057009835361e-09
-"RICLPM-free",5,"Scenario~2","Step","Scenario 2",0.027832665078271
-"RICLPM-free",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0362853142501979
-"RICLPM-free",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00528196764886218
-"RICLPM-free",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00431530685166504
-"RICLPM-free",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0199588796982633
-"RICLPM-free",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0175664477719476
-"RICLPM-free",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00689089736739623
-"RICLPM-free",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000482889570857958
-"RICLPM-free",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000718083707362649
-"RICLPM-free",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.0396212177329034
+"RICLPM",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0636564521375006
+"RICLPM",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.000655916904819309
+"RICLPM",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0245681419838115
+"RICLPM",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00301964730572304
+"RICLPM",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0255687952991936
+"RICLPM",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0141952478743119
+"RICLPM",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00215152635611153
+"RICLPM",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000208171055584655
+"RICLPM",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0259761099728633
+"RICLPM",3,"Scenario~0","No~Confounding","Scenario 0",6.38381206230498e-09
+"RICLPM",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.45155752695469e-09
+"RICLPM",3,"Scenario~2","Step","Scenario 2",0.0254701079325567
+"RICLPM",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0609516584715543
+"RICLPM",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.000746141948144652
+"RICLPM",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0145287707091116
+"RICLPM",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00449675929342548
+"RICLPM",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0168482405763561
+"RICLPM",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00761764037215111
+"RICLPM",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000903813473087475
+"RICLPM",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000681742094791923
+"RICLPM",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.0173371678921707
+"RICLPM",4,"Scenario~0","No~Confounding","Scenario 0",3.11479175785223e-11
+"RICLPM",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",7.62576321533537e-09
+"RICLPM",4,"Scenario~2","Step","Scenario 2",0.00557965467492855
+"RICLPM",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.000914269164834391
+"RICLPM",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00301448508361087
+"RICLPM",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0143667053977276
+"RICLPM",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00497525070592558
+"RICLPM",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0194412538480814
+"RICLPM",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0165167162876003
+"RICLPM",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000410220941348363
+"RICLPM",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00179662714715929
+"RICLPM",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0104000132112145
+"RICLPM",5,"Scenario~0","No~Confounding","Scenario 0",2.9993827560526e-09
+"RICLPM",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",5.4843467961474e-09
+"RICLPM",5,"Scenario~2","Step","Scenario 2",0.0186151525681834
+"RICLPM",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0312143442885907
+"RICLPM",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",2.96595453457005e-05
+"RICLPM",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0122854488309374
+"RICLPM",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0136678350721866
+"RICLPM",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0249535558326087
+"RICLPM",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00339320108213188
+"RICLPM",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.00163650531695626
+"RICLPM",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000626939364507584
+"RICLPM",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.0345971005602193
+"RICLPM-free",2,"Scenario~0","No~Confounding","Scenario 0",0.137195481548247
+"RICLPM-free",2,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.05282171869447e-09
+"RICLPM-free",2,"Scenario~2","Step","Scenario 2",0.0300019552102349
+"RICLPM-free",2,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0299465649696692
+"RICLPM-free",2,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00587925249513745
+"RICLPM-free",2,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00529788980510854
+"RICLPM-free",2,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00161480654589512
+"RICLPM-free",2,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.000405816199882003
+"RICLPM-free",2,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.012843815924919
+"RICLPM-free",2,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",8.8966706212501e-05
+"RICLPM-free",2,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000381716134174315
+"RICLPM-free",2,"Scenario~6","Chaotic~Effects","Scenario 6",0.0530199526323755
+"RICLPM-free",3,"Scenario~0","No~Confounding","Scenario 0",0.0772723923877979
+"RICLPM-free",3,"Scenario~1","Stable~Confounder~Effects","Scenario 1",7.29268673227423e-10
+"RICLPM-free",3,"Scenario~2","Step","Scenario 2",0.00715201584179216
+"RICLPM-free",3,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0134586952034966
+"RICLPM-free",3,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00257496333981529
+"RICLPM-free",3,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.0013561787370865
+"RICLPM-free",3,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.00182417148825922
+"RICLPM-free",3,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00291520179492595
+"RICLPM-free",3,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00125794795502594
+"RICLPM-free",3,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000473139333477229
+"RICLPM-free",3,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00062448555651197
+"RICLPM-free",3,"Scenario~6","Chaotic~Effects","Scenario 6",0.0221509819789887
+"RICLPM-free",4,"Scenario~0","No~Confounding","Scenario 0",2.4036083401402e-08
+"RICLPM-free",4,"Scenario~1","Stable~Confounder~Effects","Scenario 1",3.08944383964338e-10
+"RICLPM-free",4,"Scenario~2","Step","Scenario 2",0.0232838226524429
+"RICLPM-free",4,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0244977563051273
+"RICLPM-free",4,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00421201661981022
+"RICLPM-free",4,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00441557080089539
+"RICLPM-free",4,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.0109950813134854
+"RICLPM-free",4,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.00850135775171199
+"RICLPM-free",4,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.0120901315183936
+"RICLPM-free",4,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000402471430767118
+"RICLPM-free",4,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.00128521031171344
+"RICLPM-free",4,"Scenario~6","Chaotic~Effects","Scenario 6",0.0324575853921573
+"RICLPM-free",5,"Scenario~0","No~Confounding","Scenario 0",3.26018170793141e-10
+"RICLPM-free",5,"Scenario~1","Stable~Confounder~Effects","Scenario 1",1.00646051215403e-09
+"RICLPM-free",5,"Scenario~2","Step","Scenario 2",0.0278326650782704
+"RICLPM-free",5,"Scenario~3*italic('A')","Linear","Scenario 3A",0.0362853141799142
+"RICLPM-free",5,"Scenario~3*italic('B')","Proportional","Scenario 3B",0.00528196388076348
+"RICLPM-free",5,"Scenario~4*italic('A')","Part-Step","Scenario 4A",0.00431530685166363
+"RICLPM-free",5,"Scenario~4*italic('B')","Part-Step~Opposite","Scenario 4B",0.019958879698242
+"RICLPM-free",5,"Scenario~5*italic('A')","Part-Linear","Scenario 5A",0.0175664477719479
+"RICLPM-free",5,"Scenario~5*italic('B')","Part-Linear~Opposite","Scenario 5B",0.00689087884880567
+"RICLPM-free",5,"Scenario~5*italic('C')","Part-Proportional","Scenario 5C",0.000482889570857889
+"RICLPM-free",5,"Scenario~5*italic('D')","Part-Proportional~Opposite","Scenario 5D",0.000718084029744048
+"RICLPM-free",5,"Scenario~6","Chaotic~Effects","Scenario 6",0.0396212177329194

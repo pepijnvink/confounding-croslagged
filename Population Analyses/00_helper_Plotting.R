@@ -417,8 +417,9 @@ write.csv(Results_rel, paste0("00_Data/PlotData/", Prefix, "Results_rel.csv"),
 # 1) Bias -------------------------------------------------------------------- #
 # ============================================================================ #
 pA_Bias <- ggplot(subset(Results, Scenario %in% group_A),
-                  aes(x = time, y = Bias, col = model_lab, group = model_lab)) +
-  geom_line() + geom_point() +
+                  aes(x = time, y = Bias, col = model_lab, group = model_lab))  +
+  geom_line(position = position_dodge(width = 0.4)) +
+  geom_point(position = position_dodge(width = 0.4)) +
   facet_grid(effect_parsed ~ Scenario, 
              labeller = label_parsed, scales = "free_y") +
   scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -426,8 +427,9 @@ pA_Bias <- ggplot(subset(Results, Scenario %in% group_A),
   theme_minimal() + theme(legend.position = "none")
 
 pB_Bias <- ggplot(subset(Results, Scenario %in% group_B),
-                  aes(x = time, y = Bias, col = model_lab, group = model_lab)) +
-  geom_line() + geom_point() +
+                  aes(x = time, y = Bias, col = model_lab, group = model_lab))  +
+  geom_line(position = position_dodge(width = 0.4)) +
+  geom_point(position = position_dodge(width = 0.4)) +
   facet_grid(effect_parsed ~ Scenario, 
              labeller = label_parsed, scales = "free_y") +
   scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -446,8 +448,9 @@ ggsave(paste0("00_Figures/", Prefix, "Bias.pdf"), p_Bias_double,
 # 2) Expected Z-Value -------------------------------------------------------- #
 # ============================================================================ #
 pA_Z <- ggplot(subset(Results, Scenario %in% group_A),
-               aes(x = time, y = z, col = model_lab, group = model_lab)) +
-  geom_line() + geom_point() +
+               aes(x = time, y = z, col = model_lab, group = model_lab))  +
+  geom_line(position = position_dodge(width = 0.4)) +
+  geom_point(position = position_dodge(width = 0.4)) +
   facet_grid(effect_parsed ~ Scenario,
              labeller = label_parsed, scales = "free_y") +
   scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -455,8 +458,9 @@ pA_Z <- ggplot(subset(Results, Scenario %in% group_A),
   theme_minimal() + theme(legend.position = "none")
 
 pB_Z <- ggplot(subset(Results, Scenario %in% group_B),
-               aes(x = time, y = z, col = model_lab, group = model_lab)) +
-  geom_line() + geom_point() +
+               aes(x = time, y = z, col = model_lab, group = model_lab))  +
+  geom_line(position = position_dodge(width = 0.4)) +
+  geom_point(position = position_dodge(width = 0.4)) +
   facet_grid(effect_parsed ~ Scenario,
              labeller = label_parsed, scales = "free_y") +
   scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -473,9 +477,11 @@ ggsave(paste0("00_Figures/", Prefix, "Z.pdf"), p_Z_double,
 # ============================================================================ #
 # 3) Relative Bias ----------------------------------------------------------- #
 # ============================================================================ #
+# jitter x axis
 pA_RelBias <- ggplot(subset(Results_rel, Scenario %in% group_A),
                      aes(x = time, y = RelBiasPercent, col = model_lab, group = model_lab)) +
-  geom_line() + geom_point() +
+  geom_line(position = position_dodge(width = 0.4)) +
+  geom_point(position = position_dodge(width = 0.4)) +
   facet_grid(effect_parsed ~ Scenario, labeller = label_parsed) +
   scale_color_manual(values = model_colors, breaks = names(model_colors)) +
   labs(color = "Models", x = "Time t",
@@ -484,7 +490,8 @@ pA_RelBias <- ggplot(subset(Results_rel, Scenario %in% group_A),
 
 pB_RelBias <- ggplot(subset(Results_rel, Scenario %in% group_B),
                      aes(x = time, y = RelBiasPercent, col = model_lab, group = model_lab)) +
-  geom_line() + geom_point() +
+  geom_line(position = position_dodge(width = 0.4)) + 
+  geom_point(position = position_dodge(width = 0.4)) +
   facet_grid(effect_parsed ~ Scenario, labeller = label_parsed) +
   scale_color_manual(values = model_colors, breaks = names(model_colors)) +
   labs(color = "Models", x = "Time t",
@@ -538,8 +545,9 @@ write.csv(RMSE_df, paste0("00_Data/PlotData/", Prefix, "RMSE_df.csv"),
           row.names = FALSE)
 
 pA_RMSE <- ggplot(subset(RMSE_df, Scenario %in% group_A),
-                  aes(x = time, y = RMSE, col = model_lab)) +
-  geom_point() + geom_line() +
+                  aes(x = time, y = RMSE, col = model_lab))  +
+  geom_line(position = position_dodge(width = 0.4)) +
+  geom_point(position = position_dodge(width = 0.4)) +
   facet_grid(. ~ Scenario, labeller = label_parsed) +
   scale_color_manual(values = model_colors, breaks = names(model_colors)) +
   labs(color = "Models", x = "Time t",
@@ -548,8 +556,9 @@ Bias across Coefficients") +
   theme_minimal() + theme(legend.position = "none")
 
 pB_RMSE <- ggplot(subset(RMSE_df, Scenario %in% group_B),
-                  aes(x = time, y = RMSE, col = model_lab)) +
-  geom_point() + geom_line() +
+                  aes(x = time, y = RMSE, col = model_lab))  +
+  geom_line(position = position_dodge(width = 0.4)) +
+  geom_point(position = position_dodge(width = 0.4)) +
   facet_grid(. ~ Scenario, labeller = label_parsed) +
   scale_color_manual(values = model_colors, breaks = names(model_colors)) +
   labs(color = "Models", x = "Time t",
@@ -766,8 +775,9 @@ if (Add_Selection_Plots) {
     subset(Results, Scenario %in% group_A &
              Scenario_plain %in% selected_scenarios),
     aes(x = time, y = Bias, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario, 
                labeller = label_parsed, scales = "free_y") +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -778,8 +788,9 @@ if (Add_Selection_Plots) {
     subset(Results, Scenario %in% group_B &
              Scenario_plain %in% selected_scenarios),
     aes(x = time, y = Bias, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario, 
                labeller = label_parsed, scales = "free_y") +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -807,8 +818,8 @@ if (Add_Selection_Plots) {
     subset(Results, Scenario %in% group_A &
              Scenario_plain %in% not_selected_scenarios),
     aes(x = time, y = Bias, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) + geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario, 
                labeller = label_parsed, scales = "free_y") +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -819,8 +830,8 @@ if (Add_Selection_Plots) {
     subset(Results, Scenario %in% group_B &
              Scenario_plain %in% not_selected_scenarios),
     aes(x = time, y = Bias, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) + geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario, 
                labeller = label_parsed, scales = "free_y") +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -849,8 +860,9 @@ if (Add_Selection_Plots) {
     subset(Results, Scenario %in% group_A &
              Scenario_plain %in% selected_scenarios),
     aes(x = time, y = z, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario,
                labeller = label_parsed, scales = "free_y") +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -862,8 +874,9 @@ if (Add_Selection_Plots) {
     subset(Results, Scenario %in% group_B &
              Scenario_plain %in% selected_scenarios),
     aes(x = time, y = z, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario,
                labeller = label_parsed, scales = "free_y") +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -892,8 +905,9 @@ if (Add_Selection_Plots) {
     subset(Results, Scenario %in% group_A &
              Scenario_plain %in% not_selected_scenarios),
     aes(x = time, y = z, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario,
                labeller = label_parsed, scales = "free_y") +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -905,8 +919,9 @@ if (Add_Selection_Plots) {
     subset(Results, Scenario %in% group_B &
              Scenario_plain %in% not_selected_scenarios),
     aes(x = time, y = z, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario,
                labeller = label_parsed, scales = "free_y") +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -935,8 +950,9 @@ if (Add_Selection_Plots) {
     subset(Results_rel, Scenario %in% group_A &
              Scenario_plain %in% selected_scenarios),
     aes(x = time, y = RelBiasPercent, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario,
                labeller = label_parsed) +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -948,8 +964,9 @@ if (Add_Selection_Plots) {
     subset(Results_rel, Scenario %in% group_B &
              Scenario_plain %in% selected_scenarios),
     aes(x = time, y = RelBiasPercent, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario,
                labeller = label_parsed) +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -978,8 +995,9 @@ if (Add_Selection_Plots) {
     subset(Results_rel, Scenario %in% group_A &
              Scenario_plain %in% not_selected_scenarios),
     aes(x = time, y = RelBiasPercent, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario,
                labeller = label_parsed) +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -991,8 +1009,9 @@ if (Add_Selection_Plots) {
     subset(Results_rel, Scenario %in% group_B &
              Scenario_plain %in% not_selected_scenarios),
     aes(x = time, y = RelBiasPercent, col = model_lab, group = model_lab)
-  ) +
-    geom_line() + geom_point() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(effect_parsed ~ Scenario,
                labeller = label_parsed) +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
@@ -1118,8 +1137,9 @@ if (Add_Selection_Plots) {
     subset(RMSE_df, Scenario %in% group_A &
              Scenario_plain %in% selected_scenarios),
     aes(x = time, y = RMSE, col = model_lab)
-  ) +
-    geom_point() + geom_line() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(. ~ Scenario, labeller = label_parsed) +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
     labs(color = "Models", x = "Time t", 
@@ -1131,8 +1151,9 @@ Bias across Coefficients") +
     subset(RMSE_df, Scenario %in% group_B &
              Scenario_plain %in% selected_scenarios),
     aes(x = time, y = RMSE, col = model_lab)
-  ) +
-    geom_point() + geom_line() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(. ~ Scenario, labeller = label_parsed) +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
     labs(color = "Models", x = "Time t", 
@@ -1161,8 +1182,9 @@ Bias across Coefficients") +
     subset(RMSE_df, Scenario %in% group_A &
              Scenario_plain %in% not_selected_scenarios),
     aes(x = time, y = RMSE, col = model_lab)
-  ) +
-    geom_point() + geom_line() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(. ~ Scenario, labeller = label_parsed) +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
     labs(color = "Models", x = "Time t", 
@@ -1174,8 +1196,9 @@ Bias across Coefficients") +
     subset(RMSE_df, Scenario %in% group_B &
              Scenario_plain %in% not_selected_scenarios),
     aes(x = time, y = RMSE, col = model_lab)
-  ) +
-    geom_point() + geom_line() +
+  )  +
+    geom_line(position = position_dodge(width = 0.4)) +
+    geom_point(position = position_dodge(width = 0.4)) +
     facet_grid(. ~ Scenario, labeller = label_parsed) +
     scale_color_manual(values = model_colors, breaks = names(model_colors)) +
     labs(color = "Models", x = "Time t", 
